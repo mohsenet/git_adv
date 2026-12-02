@@ -28,3 +28,19 @@ git remote set-url origin git@github.com:mohsenet/fastapi-next-demo.git
 # Use SSH
 git push -u origin main
 ```
+
+---
+
+### Ignoring everything in a folder except `.gitkeep`
+```bash
+# Ignore everything in the logs directory
+logs/*
+# But keep the .gitkeep placeholder
+!logs/.gitkeep
+```
+
+If you also have subdirectories
+```bash
+logs/**
+!logs/.gitkeep
+```

@@ -17,4 +17,46 @@
 - [when 22 port block](https://github.com/mohsenet/my_git_adventures/tree/main/commands/when_22_port_block)
 
 
-If you can find useful git command here, I will glad about that.
+---
+
+## Professional Git workflow(Essential commands)
+
+nitialize a new repository, if one does not already exist:
+```bash
+git init
+```
+
+Inspect the current state:
+```bash
+git status
+git diff
+git log --oneline -10
+```
+
+Create a development branch:
+```bash
+git switch -c feature/hybrid-retrieval
+```
+
+Review the changes:
+```bash
+git diff --stat
+git diff --check
+git diff
+```
+
+Create a checkpoint after reviewing and testing:
+```bash
+git add -p
+git commit -m "feat: implement hybrid retrieval"
+```
+For untracked files, review and stage them explicitly using git add <filename>.
+
+Merge after approval:
+```bash
+git switch main
+git merge --no-ff feature/hybrid-retrieval
+```
+
+If you work with Codex"
+Do not allow it to commit secrets, automatically delete branches, force-push, or discard uncommitted changes.
